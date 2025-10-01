@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tutor-edx-myapi"
+version = "0.1.0"
+description = "Demo API for Open edX via Tutor"
+readme = "README.md"
+requires-python = ">=3.8"
+dependencies = ["Django>=3.2", "djangorestframework>=3.12"]
+
+[tool.setuptools.packages.find]
+where = ["."]
+
+[tool.setuptools.package-data]
+myapi = ["templates/**/*.html", "static/**/*"]

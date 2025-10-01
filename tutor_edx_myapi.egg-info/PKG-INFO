@@ -1,0 +1,8 @@
+Metadata-Version: 2.4
+Name: tutor-edx-myapi
+Version: 0.1.0
+Summary: Demo API for Open edX via Tutor
+Requires-Python: >=3.8
+Description-Content-Type: text/markdown
+Requires-Dist: Django>=3.2
+Requires-Dist: djangorestframework>=3.12
